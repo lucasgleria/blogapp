@@ -187,3 +187,7 @@ Este projeto está licenciado sob a Licença MIT. Veja o arquivo [LICENSE](https
   - [Documentação MongoDB](https://www.mongodb.com/docs/)
   - [Documentação Bootstrap](https://getbootstrap.com/docs/5.3/)
   - [Documentação Railway](https://railway.app/docs/)
+
+---
+
+Se este projeto te ajuda, você pode apoiar com um café: [buymeacoffee.com/lucasleria](https://buymeacoffee.com/lucasleria)
